@@ -2,4 +2,5 @@
 local
 *.pdf
 *.xlsx
+*.xlsx#
 *.csv
